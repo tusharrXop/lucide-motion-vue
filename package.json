@@ -71,7 +71,8 @@
     "docs:closeup": "node scripts/record-closeup.mjs",
     "docs:captures": "pnpm docs:hero && pnpm docs:social && pnpm docs:closeup",
     "forge": "vite --config forge/vite.config.ts",
-    "prepublishOnly": "pnpm build"
+    "prepublishOnly": "pnpm build",
+    "prepare": "pnpm build"
   },
   "publishConfig": {
     "access": "public"
